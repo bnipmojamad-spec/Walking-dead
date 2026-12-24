@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bnipmojamad-spec.github.io/Walking-dead/sitemap.xml
